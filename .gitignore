@@ -1,0 +1,11 @@
+build/
+build-*/
+cmake-build-*/
+.idea/
+*.user
+library_data.json
+*.gcda
+*.gcno
+*.info
+coverage_html/
+.DS_Store

@@ -1,0 +1,90 @@
+{
+    "books": [
+        {
+            "author": "Л. Н. Толстой",
+            "copies": 3,
+            "id": 1,
+            "title": "Война и мир",
+            "year": 1869
+        },
+        {
+            "author": "М. А. Булгаков",
+            "copies": 1,
+            "id": 2,
+            "title": "Мастер и Маргарита",
+            "year": 1967
+        },
+        {
+            "author": "Ф. М. Достоевский",
+            "copies": 2,
+            "id": 3,
+            "title": "Преступление и наказание",
+            "year": 1866
+        },
+        {
+            "author": "А. С. Пушкин",
+            "copies": 2,
+            "id": 4,
+            "title": "Евгений Онегин",
+            "year": 1833
+        },
+        {
+            "author": "Robert C. Martin",
+            "copies": 2,
+            "id": 5,
+            "title": "Clean Code",
+            "year": 2008
+        }
+    ],
+    "loans": [
+        {
+            "bookId": 1,
+            "dueDate": "2026-11-24",
+            "id": 1,
+            "issueDate": "2026-11-10",
+            "readerId": 1,
+            "returnDate": "",
+            "returned": false
+        },
+        {
+            "bookId": 2,
+            "dueDate": "2026-12-31",
+            "id": 2,
+            "issueDate": "2026-12-01",
+            "readerId": 2,
+            "returnDate": "2026-12-17",
+            "returned": true
+        },
+        {
+            "bookId": 3,
+            "dueDate": "2026-10-15",
+            "id": 3,
+            "issueDate": "2026-10-01",
+            "readerId": 3,
+            "returnDate": "2026-10-14",
+            "returned": true
+        }
+    ],
+    "readers": [
+        {
+            "id": 1,
+            "name": "Иванов Иван Иванович",
+            "phone": "+7 900 111-22-33"
+        },
+        {
+            "id": 2,
+            "name": "Петрова Анна Сергеевна",
+            "phone": "+7 900 222-33-44"
+        },
+        {
+            "id": 3,
+            "name": "Сидоров Пётр Алексеевич",
+            "phone": "+7 900 333-44-55"
+        },
+        {
+            "id": 4,
+            "name": "Козлова Мария Андреевна",
+            "phone": "+7 900 444-55-66"
+        }
+    ]
+}
